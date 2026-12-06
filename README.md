@@ -1,0 +1,2 @@
+# component_libs
+Kicad_library_passives
