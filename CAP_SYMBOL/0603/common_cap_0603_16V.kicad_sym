@@ -1,0 +1,3485 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "kicad_symbol_editor")
+	(generator_version "10.0")
+	(symbol "C_0603_220nF_16V_X7R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.254 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "220nF"
+			(at 0.254 -2.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "220nF, 16V, X7R, +/-10%, 0603 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1C224K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "C1608X7R1C224K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Dielectric" "X7R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0603" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0603_220nF_16V_X7R_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_0603_220nF_16V_X7R_1_1"
+			(text "0603 16V"
+				(at 0 0 0)
+				(effects
+					(font
+						(face "Arial Narrow")
+						(size 0.635 0.635)
+						(thickness 0.127)
+						(bold yes)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "C_0603_330nF_16V_X5R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.254 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "330nF"
+			(at 0.254 -2.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "330nF, 16V, X5R, +/-10%, 0603 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X5R1C334K080AA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "C1608X5R1C334K080AA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0603" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0603_330nF_16V_X5R_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_0603_330nF_16V_X5R_1_1"
+			(text "0603 16V"
+				(at 0 0 0)
+				(effects
+					(font
+						(face "Arial Narrow")
+						(size 0.635 0.635)
+						(thickness 0.127)
+						(bold yes)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "C_0603_330nF_16V_X7R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.254 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "330nF"
+			(at 0.254 -2.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "330nF, 16V, X7R, +/-10%, 0603 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1C334K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "C1608X7R1C334K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Dielectric" "X7R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0603" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0603_330nF_16V_X7R_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_0603_330nF_16V_X7R_1_1"
+			(text "0603 16V"
+				(at 0 0 0)
+				(effects
+					(font
+						(face "Arial Narrow")
+						(size 0.635 0.635)
+						(thickness 0.127)
+						(bold yes)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "C_0603_470nF_16V_X5R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.254 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "470nF"
+			(at 0.254 -2.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "470nF, 16V, X5R, +/-10%, 0603 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X5R1C474K080AA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "C1608X5R1C474K080AA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0603" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0603_470nF_16V_X5R_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_0603_470nF_16V_X5R_1_1"
+			(text "0603 16V"
+				(at 0 0 0)
+				(effects
+					(font
+						(face "Arial Narrow")
+						(size 0.635 0.635)
+						(thickness 0.127)
+						(bold yes)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "C_0603_470nF_16V_X7R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.254 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "470nF"
+			(at 0.254 -2.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "470nF, 16V, X7R, +/-10%, 0603 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1C474K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "C1608X7R1C474K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Dielectric" "X7R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0603" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0603_470nF_16V_X7R_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_0603_470nF_16V_X7R_1_1"
+			(text "0603 16V"
+				(at 0 0 0)
+				(effects
+					(font
+						(face "Arial Narrow")
+						(size 0.635 0.635)
+						(thickness 0.127)
+						(bold yes)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "C_0603_680nF_16V_X5R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.254 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "680nF"
+			(at 0.254 -2.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "680nF, 16V, X5R, +/-10%, 0603 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X5R1C684K080AA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "C1608X5R1C684K080AA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0603" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0603_680nF_16V_X5R_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_0603_680nF_16V_X5R_1_1"
+			(text "0603 16V"
+				(at 0 0 0)
+				(effects
+					(font
+						(face "Arial Narrow")
+						(size 0.635 0.635)
+						(thickness 0.127)
+						(bold yes)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "C_0603_680nF_16V_X6S"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.254 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "680nF"
+			(at 0.254 -2.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "680nF, 16V, X6S, +/-10%, 0603 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X6S1C684K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "C1608X6S1C684K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Dielectric" "X6S" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0603" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0603_680nF_16V_X6S_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_0603_680nF_16V_X6S_1_1"
+			(text "0603 16V"
+				(at 0 0 0)
+				(effects
+					(font
+						(face "Arial Narrow")
+						(size 0.635 0.635)
+						(thickness 0.127)
+						(bold yes)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "C_0603_680nF_16V_X7R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.254 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "680nF"
+			(at 0.254 -2.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "680nF, 16V, X7R, +/-10%, 0603 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1C684K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "C1608X7R1C684K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Dielectric" "X7R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0603" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0603_680nF_16V_X7R_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_0603_680nF_16V_X7R_1_1"
+			(text "0603 16V"
+				(at 0 0 0)
+				(effects
+					(font
+						(face "Arial Narrow")
+						(size 0.635 0.635)
+						(thickness 0.127)
+						(bold yes)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "C_0603_1uF_16V_X5R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.254 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 0.254 -2.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "1uF, 16V, X5R, +/-10%, 0603 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X5R1C105K080AA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "C1608X5R1C105K080AA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0603" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0603_1uF_16V_X5R_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_0603_1uF_16V_X5R_1_1"
+			(text "0603 16V"
+				(at 0 0 0)
+				(effects
+					(font
+						(face "Arial Narrow")
+						(size 0.635 0.635)
+						(thickness 0.127)
+						(bold yes)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "C_0603_1uF_16V_X6S"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.254 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 0.254 -2.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "1uF, 16V, X6S, +/-10%, 0603 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X6S1C105K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "C1608X6S1C105K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Dielectric" "X6S" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0603" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0603_1uF_16V_X6S_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_0603_1uF_16V_X6S_1_1"
+			(text "0603 16V"
+				(at 0 0 0)
+				(effects
+					(font
+						(face "Arial Narrow")
+						(size 0.635 0.635)
+						(thickness 0.127)
+						(bold yes)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "C_0603_1uF_16V_X7R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.254 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 0.254 -2.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "1uF, 16V, X7R, +/-10%, 0603 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1C105K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "C1608X7R1C105K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Dielectric" "X7R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0603" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0603_1uF_16V_X7R_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_0603_1uF_16V_X7R_1_1"
+			(text "0603 16V"
+				(at 0 0 0)
+				(effects
+					(font
+						(face "Arial Narrow")
+						(size 0.635 0.635)
+						(thickness 0.127)
+						(bold yes)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "C_0603_1p5uF_16V_X5R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.254 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1.5uF"
+			(at 0.254 -2.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "1.5uF, 16V, X5R, +/-10%, 0603 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X5R1C155K080AB" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "C1608X5R1C155K080AB" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0603" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0603_1p5uF_16V_X5R_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_0603_1p5uF_16V_X5R_1_1"
+			(text "0603 16V"
+				(at 0 0 0)
+				(effects
+					(font
+						(face "Arial Narrow")
+						(size 0.635 0.635)
+						(thickness 0.127)
+						(bold yes)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "C_0603_1p5uF_16V_X6S"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.254 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1.5uF"
+			(at 0.254 -2.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "1.5uF, 16V, X6S, +/-10%, 0603 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X6S1C155K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "C1608X6S1C155K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Dielectric" "X6S" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0603" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0603_1p5uF_16V_X6S_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_0603_1p5uF_16V_X6S_1_1"
+			(text "0603 16V"
+				(at 0 0 0)
+				(effects
+					(font
+						(face "Arial Narrow")
+						(size 0.635 0.635)
+						(thickness 0.127)
+						(bold yes)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "C_0603_1p5uF_16V_X7S"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.254 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1.5uF"
+			(at 0.254 -2.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "1.5uF, 16V, X7S, +/-10%, 0603 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7S1C155K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "C1608X7S1C155K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Dielectric" "X7S" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0603" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0603_1p5uF_16V_X7S_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_0603_1p5uF_16V_X7S_1_1"
+			(text "0603 16V"
+				(at 0 0 0)
+				(effects
+					(font
+						(face "Arial Narrow")
+						(size 0.635 0.635)
+						(thickness 0.127)
+						(bold yes)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "C_0603_2p2uF_16V_X5R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.254 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2uF"
+			(at 0.254 -2.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "2.2uF, 16V, X5R, +/-10%, 0603 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X5R1C225K080AB" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "C1608X5R1C225K080AB" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0603" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0603_2p2uF_16V_X5R_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_0603_2p2uF_16V_X5R_1_1"
+			(text "0603 16V"
+				(at 0 0 0)
+				(effects
+					(font
+						(face "Arial Narrow")
+						(size 0.635 0.635)
+						(thickness 0.127)
+						(bold yes)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "C_0603_2p2uF_16V_X6S"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.254 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2uF"
+			(at 0.254 -2.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "2.2uF, 16V, X6S, +/-10%, 0603 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X6S1C225K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "C1608X6S1C225K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Dielectric" "X6S" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0603" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0603_2p2uF_16V_X6S_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_0603_2p2uF_16V_X6S_1_1"
+			(text "0603 16V"
+				(at 0 0 0)
+				(effects
+					(font
+						(face "Arial Narrow")
+						(size 0.635 0.635)
+						(thickness 0.127)
+						(bold yes)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "C_0603_2p2uF_16V_X7S"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.254 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2uF"
+			(at 0.254 -2.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "2.2uF, 16V, X7S, +/-10%, 0603 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7S1C225K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "C1608X7S1C225K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Dielectric" "X7S" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0603" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0603_2p2uF_16V_X7S_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_0603_2p2uF_16V_X7S_1_1"
+			(text "0603 16V"
+				(at 0 0 0)
+				(effects
+					(font
+						(face "Arial Narrow")
+						(size 0.635 0.635)
+						(thickness 0.127)
+						(bold yes)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "C_0603_3p3uF_16V_X5R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.254 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "3.3uF"
+			(at 0.254 -2.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "3.3uF, 16V, X5R, +/-10%, 0603 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X5R1C335K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "C1608X5R1C335K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0603" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0603_3p3uF_16V_X5R_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_0603_3p3uF_16V_X5R_1_1"
+			(text "0603 16V"
+				(at 0 0 0)
+				(effects
+					(font
+						(face "Arial Narrow")
+						(size 0.635 0.635)
+						(thickness 0.127)
+						(bold yes)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "C_0603_3p3uF_16V_X6S"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.254 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "3.3uF"
+			(at 0.254 -2.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "3.3uF, 16V, X6S, +/-10%, 0603 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X6S1C335K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "C1608X6S1C335K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Dielectric" "X6S" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0603" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0603_3p3uF_16V_X6S_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_0603_3p3uF_16V_X6S_1_1"
+			(text "0603 16V"
+				(at 0 0 0)
+				(effects
+					(font
+						(face "Arial Narrow")
+						(size 0.635 0.635)
+						(thickness 0.127)
+						(bold yes)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "C_0603_4p7uF_16V_X5R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.254 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7uF"
+			(at 0.254 -2.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "4.7uF, 16V, X5R, +/-10%, 0603 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X5R1C475K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "C1608X5R1C475K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0603" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0603_4p7uF_16V_X5R_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_0603_4p7uF_16V_X5R_1_1"
+			(text "0603 16V"
+				(at 0 0 0)
+				(effects
+					(font
+						(face "Arial Narrow")
+						(size 0.635 0.635)
+						(thickness 0.127)
+						(bold yes)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "C_0603_4p7uF_16V_X6S"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.254 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7uF"
+			(at 0.254 -2.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "4.7uF, 16V, X6S, +/-10%, 0603 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X6S1C475K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "C1608X6S1C475K080AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Dielectric" "X6S" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0603" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0603_4p7uF_16V_X6S_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_0603_4p7uF_16V_X6S_1_1"
+			(text "0603 16V"
+				(at 0 0 0)
+				(effects
+					(font
+						(face "Arial Narrow")
+						(size 0.635 0.635)
+						(thickness 0.127)
+						(bold yes)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "C_0603_6p8uF_16V_X5R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.254 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "6.8uF"
+			(at 0.254 -2.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "6.8uF, 16V, X5R, +/-10%, 0603 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X5R1C685K080AB" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "C1608X5R1C685K080AB" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0603" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0603_6p8uF_16V_X5R_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_0603_6p8uF_16V_X5R_1_1"
+			(text "0603 16V"
+				(at 0 0 0)
+				(effects
+					(font
+						(face "Arial Narrow")
+						(size 0.635 0.635)
+						(thickness 0.127)
+						(bold yes)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "C_0603_10uF_16V_X5R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.254 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 0.254 -2.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "10uF, 16V, X5R, +/-20%, 0603 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X5R1C106M080AB" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "C1608X5R1C106M080AB" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-20%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0603" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0603_10uF_16V_X5R_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_0603_10uF_16V_X5R_1_1"
+			(text "0603 16V"
+				(at 0 0 0)
+				(effects
+					(font
+						(face "Arial Narrow")
+						(size 0.635 0.635)
+						(thickness 0.127)
+						(bold yes)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "C_0603_22uF_16V_X5R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.254 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22uF"
+			(at 0.254 -2.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "22uF, 16V, X5R, +/-20%, 0603 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL10A226MO7JZNC_Spec.pdf" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer" "Samsung Electro-Mechanics" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "CL10A226MO7JZNC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-20%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0603" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0603_22uF_16V_X5R_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_0603_22uF_16V_X5R_1_1"
+			(text "0603 16V"
+				(at 0 0 0)
+				(effects
+					(font
+						(face "Arial Narrow")
+						(size 0.635 0.635)
+						(thickness 0.127)
+						(bold yes)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)

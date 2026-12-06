@@ -1,0 +1,1445 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "kicad_symbol_editor")
+	(generator_version "10.0")
+	(symbol "LED_0402_Red"
+		(pin_numbers (hide yes))
+		(pin_names (offset 1.016) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "D" (at 0 2.54 0) (do_not_autoplace yes) (effects (font (size 1 1))))
+		(property "Value" "Red" (at 0 -3.81 0) (do_not_autoplace yes) (effects (font (size 1 1))))
+		(property "Package" "0402" (at 2.54 -1.27 0) (do_not_autoplace yes) (effects (font (size 0.5 0.5))))
+		(property "Manufacturer" "Kingbright" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "APG1005SEC/E-T" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/kingbright/APG1005SEC-E-T/4764967" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.32 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 78,252 units; crawled 3 weeks ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "Red 0402 indicator LED, 2 V typical at 20mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "LED_SMD:LED_0402_1005Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sim.Pins" "1=K 2=A" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Color" "Red" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Forward Voltage (Typical)" "2 V" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Test Current" "20mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wavelength" "624 nm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "LED_0402_Red_0_1"
+			(polyline
+				(pts
+					(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy 1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill (type color) (color 235 50 50 1))
+			)
+		)
+		(symbol "LED_0402_Red_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "LED_0402_Green"
+		(pin_numbers (hide yes))
+		(pin_names (offset 1.016) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "D" (at 0 2.54 0) (do_not_autoplace yes) (effects (font (size 1 1))))
+		(property "Value" "Green" (at 0 -3.81 0) (do_not_autoplace yes) (effects (font (size 1 1))))
+		(property "Package" "0402" (at 2.54 -1.27 0) (do_not_autoplace yes) (effects (font (size 0.5 0.5))))
+		(property "Manufacturer" "Kingbright" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "APG1005CGC-T" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/kingbright/APG1005CGC-T/4764964" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.32 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 491,885 units; crawled 2 months ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "Green 0402 indicator LED, 2 V typical at 20mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "LED_SMD:LED_0402_1005Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sim.Pins" "1=K 2=A" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Color" "Green" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Forward Voltage (Typical)" "2 V" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Test Current" "20mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wavelength" "571 nm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "LED_0402_Green_0_1"
+			(polyline
+				(pts
+					(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy 1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill (type color) (color 41 205 85 1))
+			)
+		)
+		(symbol "LED_0402_Green_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "LED_0402_Blue"
+		(pin_numbers (hide yes))
+		(pin_names (offset 1.016) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "D" (at 0 2.54 0) (do_not_autoplace yes) (effects (font (size 1 1))))
+		(property "Value" "Blue" (at 0 -3.81 0) (do_not_autoplace yes) (effects (font (size 1 1))))
+		(property "Package" "0402" (at 2.54 -1.27 0) (do_not_autoplace yes) (effects (font (size 0.5 0.5))))
+		(property "Manufacturer" "Kingbright" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "APHHS1005QBC/D" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/kingbright/APHHS1005QBC-D/2263568" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.39 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 138,485 units; crawled 2 months ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "Blue 0402 indicator LED, 3.3 V typical at 20mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "LED_SMD:LED_0402_1005Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sim.Pins" "1=K 2=A" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Color" "Blue" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Forward Voltage (Typical)" "3.3 V" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Test Current" "20mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wavelength" "465 nm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "LED_0402_Blue_0_1"
+			(polyline
+				(pts
+					(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy 1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill (type color) (color 25 113 242 1))
+			)
+		)
+		(symbol "LED_0402_Blue_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "LED_0402_Yellow"
+		(pin_numbers (hide yes))
+		(pin_names (offset 1.016) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "D" (at 0 2.54 0) (do_not_autoplace yes) (effects (font (size 1 1))))
+		(property "Value" "Yellow" (at 0 -3.81 0) (do_not_autoplace yes) (effects (font (size 1 1))))
+		(property "Package" "0402" (at 2.54 -1.27 0) (do_not_autoplace yes) (effects (font (size 0.5 0.5))))
+		(property "Manufacturer" "Kingbright" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "APG1005SYC-T" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/kingbright/APG1005SYC-T/4764969" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 6,870 units; crawled 5 months ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "Yellow 0402 indicator LED, 2.05 V typical at 20mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "LED_SMD:LED_0402_1005Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sim.Pins" "1=K 2=A" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Color" "Yellow" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Forward Voltage (Typical)" "2.05 V" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Test Current" "20mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wavelength" "589 nm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "LED_0402_Yellow_0_1"
+			(polyline
+				(pts
+					(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy 1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill (type color) (color 250 210 30 1))
+			)
+		)
+		(symbol "LED_0402_Yellow_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "LED_0402_Orange"
+		(pin_numbers (hide yes))
+		(pin_names (offset 1.016) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "D" (at 0 2.54 0) (do_not_autoplace yes) (effects (font (size 1 1))))
+		(property "Value" "Orange" (at 0 -3.81 0) (do_not_autoplace yes) (effects (font (size 1 1))))
+		(property "Package" "0402" (at 2.54 -1.27 0) (do_not_autoplace yes) (effects (font (size 0.5 0.5))))
+		(property "Manufacturer" "Kingbright" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "APHHS1005SECK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/kingbright/APHHS1005SECK/1747501" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.31 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 119,670 units; crawled 2 months ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "Orange 0402 indicator LED, 2.1 V typical at 20mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "LED_SMD:LED_0402_1005Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sim.Pins" "1=K 2=A" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Color" "Orange" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Forward Voltage (Typical)" "2.1 V" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Test Current" "20mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wavelength" "601 nm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "LED_0402_Orange_0_1"
+			(polyline
+				(pts
+					(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy 1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill (type color) (color 255 132 26 1))
+			)
+		)
+		(symbol "LED_0402_Orange_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "LED_0402_White"
+		(pin_numbers (hide yes))
+		(pin_names (offset 1.016) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "D" (at 0 2.54 0) (do_not_autoplace yes) (effects (font (size 1 1))))
+		(property "Value" "White" (at 0 -3.81 0) (do_not_autoplace yes) (effects (font (size 1 1))))
+		(property "Package" "0402" (at 2.54 -1.27 0) (do_not_autoplace yes) (effects (font (size 0.5 0.5))))
+		(property "Manufacturer" "Bivar Inc." (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "SM0402UWC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/bivar-inc/SM0402UWC/6810865" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.75 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 16,748 units; crawled last month; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "White 0402 indicator LED, 3.1 V typical at 20mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "LED_SMD:LED_0402_1005Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sim.Pins" "1=K 2=A" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Color" "White" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Forward Voltage (Typical)" "3.1 V" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Test Current" "20mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wavelength" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "LED_0402_White_0_1"
+			(polyline
+				(pts
+					(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy 1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill (type color) (color 255 255 255 1))
+			)
+		)
+		(symbol "LED_0402_White_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "LED_0603_Red"
+		(pin_numbers (hide yes))
+		(pin_names (offset 1.016) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "D" (at 0 2.54 0) (do_not_autoplace yes) (effects (font (size 1 1))))
+		(property "Value" "Red" (at 0 -3.81 0) (do_not_autoplace yes) (effects (font (size 1 1))))
+		(property "Package" "0603" (at 2.54 -1.27 0) (do_not_autoplace yes) (effects (font (size 0.5 0.5))))
+		(property "Manufacturer" "Kingbright" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "AA1608SURSK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/kingbright/AA1608SURSK/13679445" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 9,956 units; crawled 2 months ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "Red 0603 indicator LED, 1.95 V typical at 20mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sim.Pins" "1=K 2=A" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Color" "Red" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Forward Voltage (Typical)" "1.95 V" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Test Current" "20mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wavelength" "630 nm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "LED_0603_Red_0_1"
+			(polyline
+				(pts
+					(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy 1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill (type color) (color 235 50 50 1))
+			)
+		)
+		(symbol "LED_0603_Red_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "LED_0603_Green"
+		(pin_numbers (hide yes))
+		(pin_names (offset 1.016) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "D" (at 0 2.54 0) (do_not_autoplace yes) (effects (font (size 1 1))))
+		(property "Value" "Green" (at 0 -3.81 0) (do_not_autoplace yes) (effects (font (size 1 1))))
+		(property "Package" "0603" (at 2.54 -1.27 0) (do_not_autoplace yes) (effects (font (size 0.5 0.5))))
+		(property "Manufacturer" "Kingbright" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "APG1608ZGCK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/kingbright/APG1608ZGCK/7318966" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 54,487 units; crawled 3 months ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "Green 0603 indicator LED, 3.3 V typical at 20mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sim.Pins" "1=K 2=A" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Color" "Green" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Forward Voltage (Typical)" "3.3 V" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Test Current" "20mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wavelength" "525 nm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "LED_0603_Green_0_1"
+			(polyline
+				(pts
+					(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy 1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill (type color) (color 41 205 85 1))
+			)
+		)
+		(symbol "LED_0603_Green_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "LED_0603_Blue"
+		(pin_numbers (hide yes))
+		(pin_names (offset 1.016) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "D" (at 0 2.54 0) (do_not_autoplace yes) (effects (font (size 1 1))))
+		(property "Value" "Blue" (at 0 -3.81 0) (do_not_autoplace yes) (effects (font (size 1 1))))
+		(property "Package" "0603" (at 2.54 -1.27 0) (do_not_autoplace yes) (effects (font (size 0.5 0.5))))
+		(property "Manufacturer" "Kingbright" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "APG1608QBC/D" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/kingbright/APG1608QBC-D/1893695" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 274,938 units; crawled 2 months ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "Blue 0603 indicator LED, 3.3 V typical at 20mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sim.Pins" "1=K 2=A" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Color" "Blue" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Forward Voltage (Typical)" "3.3 V" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Test Current" "20mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wavelength" "465 nm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "LED_0603_Blue_0_1"
+			(polyline
+				(pts
+					(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy 1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill (type color) (color 25 113 242 1))
+			)
+		)
+		(symbol "LED_0603_Blue_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "LED_0603_Yellow"
+		(pin_numbers (hide yes))
+		(pin_names (offset 1.016) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "D" (at 0 2.54 0) (do_not_autoplace yes) (effects (font (size 1 1))))
+		(property "Value" "Yellow" (at 0 -3.81 0) (do_not_autoplace yes) (effects (font (size 1 1))))
+		(property "Package" "0603" (at 2.54 -1.27 0) (do_not_autoplace yes) (effects (font (size 0.5 0.5))))
+		(property "Manufacturer" "Kingbright" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "APH1608SYCK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/kingbright/APH1608SYCK/25807451" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.29 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 1,779 units; crawled last month; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "Yellow 0603 indicator LED, 2 V typical at 20mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sim.Pins" "1=K 2=A" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Color" "Yellow" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Forward Voltage (Typical)" "2 V" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Test Current" "20mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wavelength" "590 nm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "LED_0603_Yellow_0_1"
+			(polyline
+				(pts
+					(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy 1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill (type color) (color 250 210 30 1))
+			)
+		)
+		(symbol "LED_0603_Yellow_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "LED_0603_Orange"
+		(pin_numbers (hide yes))
+		(pin_names (offset 1.016) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "D" (at 0 2.54 0) (do_not_autoplace yes) (effects (font (size 1 1))))
+		(property "Value" "Orange" (at 0 -3.81 0) (do_not_autoplace yes) (effects (font (size 1 1))))
+		(property "Package" "0603" (at 2.54 -1.27 0) (do_not_autoplace yes) (effects (font (size 0.5 0.5))))
+		(property "Manufacturer" "Kingbright" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "AA1608LSESK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/kingbright/AA1608LSESK/24632682" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.47 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 1,418 units; crawled 2 months ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "Orange 0603 indicator LED, 1.85 V typical at 2mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sim.Pins" "1=K 2=A" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Color" "Orange" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Forward Voltage (Typical)" "1.85 V" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Test Current" "2mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wavelength" "605 nm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "LED_0603_Orange_0_1"
+			(polyline
+				(pts
+					(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy 1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill (type color) (color 255 132 26 1))
+			)
+		)
+		(symbol "LED_0603_Orange_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "LED_0603_White"
+		(pin_numbers (hide yes))
+		(pin_names (offset 1.016) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "D" (at 0 2.54 0) (do_not_autoplace yes) (effects (font (size 1 1))))
+		(property "Value" "White" (at 0 -3.81 0) (do_not_autoplace yes) (effects (font (size 1 1))))
+		(property "Package" "0603" (at 2.54 -1.27 0) (do_not_autoplace yes) (effects (font (size 0.5 0.5))))
+		(property "Manufacturer" "Broadcom Limited" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "HSMW-C020" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/broadcom-limited/HSMW-C020/17967964" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 1.21 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 34,831 units; crawled 2 weeks ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "White 0603 indicator LED, 3 V typical at 5mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sim.Pins" "1=K 2=A" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Color" "White" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Forward Voltage (Typical)" "3 V" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Test Current" "5mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wavelength" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "LED_0603_White_0_1"
+			(polyline
+				(pts
+					(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy 1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill (type color) (color 255 255 255 1))
+			)
+		)
+		(symbol "LED_0603_White_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+)

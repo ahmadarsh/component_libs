@@ -1,0 +1,5339 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "kicad_symbol_editor")
+	(generator_version "10.0")
+	(symbol "R_2512_0R001"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R001" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "YAGEO" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "PA2512FKF7W0R001E" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/yageo/PA2512FKF7W0R001E/5138660" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 32,031 units; crawled last month; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "2 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.001 ohm, +/-1%, 2 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R001_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R001_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R002"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R002" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "YAGEO" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "PA2512FKF7T0R002E" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/yageo/PA2512FKF7T0R002E/5913661" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 1.36 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 994 units; crawled last month; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "3 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.002 ohm, +/-1%, 3 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R002_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R002_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R003"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R003" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "YAGEO" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "PA2512FKF7W0R003E" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/yageo/PA2512FKF7W0R003E/5138662" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.88 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 19,459 units; crawled last month; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "2 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.003 ohm, +/-1%, 2 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R003_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R003_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R004"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R004" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "YAGEO" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "PA2512FKE070R004E" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/yageo/PA2512FKE070R004E/16642156" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.91 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 6,403 units; crawled 2 weeks ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "1 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.004 ohm, +/-1%, 1 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R004_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R004_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R005"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R005" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "YAGEO" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "PA2512FKE7T0R005E" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/yageo/PA2512FKE7T0R005E/22203827" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 1.23 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 8,361 units; crawled 2 months ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "3 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.005 ohm, +/-1%, 3 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R005_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R005_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R006"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R006" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "YAGEO" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "PA2512FKF7T0R006E" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/yageo/PA2512FKF7T0R006E/17012761" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 1.30 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 493 units; crawled 3 weeks ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "3 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.006 ohm, +/-1%, 3 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R006_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R006_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R0075"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R0075" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "YAGEO" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "PA2512FKF7W7U5E" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/yageo/PA2512FKF7W7U5E/16641981" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.75 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 4,428 units; crawled 2 months ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "2 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.0075 ohm, +/-1%, 2 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R0075_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R0075_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R008"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R008" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "Rohm Semiconductor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "PMR100HZPFU8L00" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/rohm-semiconductor/PMR100HZPFU8L00/1767343" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.87 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 67,935 units; crawled last month; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "2 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.008 ohm, +/-1%, 2 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R008_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R008_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R01"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R01" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "YAGEO" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "PE2512FKE7W0R01Z" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/yageo/PE2512FKE7W0R01Z/12698905" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 12,942 units; crawled 3 months ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "2 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.01 ohm, +/-1%, 2 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R01_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R01_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R012"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R012" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "YAGEO" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "PA2512FKF070R012E" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/yageo/PA2512FKF070R012E/17009870" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.87 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 3,282 units; crawled 3 weeks ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "1 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.012 ohm, +/-1%, 1 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R012_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R012_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R015"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R015" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "YAGEO" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "RL2512FK-070R015L" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/yageo/RL2512FK-070R015L/1037138" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 27,350 units; crawled 2 months ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "1 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.015 ohm, +/-1%, 1 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R015_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R015_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R018"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R018" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "Bourns Inc." (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "CRA2512-FZ-R018ELF" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/bourns-inc/CRA2512-FZ-R018ELF/16356878" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 12,255 units; crawled last month; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "3 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.018 ohm, +/-1%, 3 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R018_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R018_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R02"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R02" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "YAGEO" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "PE2512FKE7W0R02L" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/yageo/PE2512FKE7W0R02L/5138689" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.70 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 5,616 units; crawled 2 months ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "2 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.02 ohm, +/-1%, 2 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R02_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R02_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R022"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R022" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "Littelfuse Inc." (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "WPB2512QLR022FYR" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/littelfuse-inc/WPB2512QLR022FYR/18795231" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.75 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 4,000 units; crawled 3 months ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "2 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.022 ohm, +/-1%, 2 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R022_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R022_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R025"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R025" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "Bourns Inc." (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "CRA2512-FZ-R025ELF" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/bourns-inc/CRA2512-FZ-R025ELF/2563866" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.55 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 309,610 units; crawled 2 months ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "3 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.025 ohm, +/-1%, 3 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R025_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R025_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R03"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R03" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "YAGEO" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "PA2512FKE7W0R03E" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/yageo/PA2512FKE7W0R03E/16916605" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.81 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 6,173 units; crawled last month; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "2 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.03 ohm, +/-1%, 2 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R03_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R03_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R033"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R033" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "Bourns Inc." (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "CRF2512-FZ-R033ELF" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/bourns-inc/CRF2512-FZ-R033ELF/3788617" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 37,415 units; crawled last month; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "1 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.033 ohm, +/-1%, 1 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R033_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R033_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R039"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R039" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "TE Connectivity Passive Product" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "TLRP3A20WR039FTE" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/te-connectivity-passive-product/TLRP3A20WR039FTE/14652333" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 4,063 units; crawled 3 months ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "2 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.039 ohm, +/-1%, 2 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R039_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R039_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R04"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R04" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "YAGEO" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "PA2512FKE7W0R04E" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/yageo/PA2512FKE7W0R04E/16916727" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.86 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 881 units; crawled last month; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "2 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.04 ohm, +/-1%, 2 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R04_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R04_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R047"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R047" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "Susumu" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "KRL3264-C-R047-F-T1" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/susumu/KRL3264-C-R047-F-T1/1935913" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.81 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 7,954 units; crawled 3 weeks ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "1 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.047 ohm, +/-1%, 1 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R047_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R047_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R05"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R05" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "YAGEO" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "RL2512FK-070R05L" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/yageo/RL2512FK-070R05L/3885862" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.59 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 71,099 units; crawled 3 months ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "1 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.05 ohm, +/-1%, 1 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R05_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R05_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R056"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R056" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "YAGEO" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "RL2512FK-070R056L" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/yageo/RL2512FK-070R056L/3885851" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 5,079 units; crawled 2 months ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "1 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.056 ohm, +/-1%, 1 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R056_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R056_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R068"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R068" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "YAGEO" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "PA2512FKF7T0R068E" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/yageo/PA2512FKF7T0R068E/17010704" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.52 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 3,734 units; crawled last month; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "3 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.068 ohm, +/-1%, 3 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R068_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R068_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R075"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R075" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "YAGEO" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "PA2512FKF070R075E" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/yageo/PA2512FKF070R075E/16641953" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 1.49 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 6,964 units; crawled 4 months ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "2 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.075 ohm, +/-1%, 2 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R075_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R075_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R082"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R082" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "YAGEO" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "RL2512FK-070R082L" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/yageo/RL2512FK-070R082L/3885861" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.48 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 8,778 units; crawled last month; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "1 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.082 ohm, +/-1%, 1 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R082_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R082_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R1"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R1" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "YAGEO" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "PT2512FK-070R1L" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/yageo/PT2512FK-070R1L/2178346" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.69 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 35,955 units; crawled 2 weeks ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "1 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.1 ohm, +/-1%, 1 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R1_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R1_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R12"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R12" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "YAGEO" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "PT2512FK-070R12L" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/yageo/PT2512FK-070R12L/5915510" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.56 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 5,776 units; crawled 2 months ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "1 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.12 ohm, +/-1%, 1 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R12_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R12_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R15"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R15" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "YAGEO" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "PT2512FK-7W0R15L" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/yageo/PT2512FK-7W0R15L/5915551" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 4,471 units; crawled last month; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "2 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.15 ohm, +/-1%, 2 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R15_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R15_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R18"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R18" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "Panasonic Industry" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "ERJ-1TRSFR18U" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/panasonic-industry/ERJ-1TRSFR18U/19246809" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 366 units; crawled 3 weeks ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "1 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.18 ohm, +/-1%, 1 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R18_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R18_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R2"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R2" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "Panasonic Industry" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "ERJ-1TRSFR20U" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/panasonic-industry/ERJ-1TRSFR20U/19244025" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 504 units; crawled last month; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "1 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.2 ohm, +/-1%, 1 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R2_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R2_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R22"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R22" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "Panasonic Industry" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "ERJ-1TRQFR22U" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/panasonic-industry/ERJ-1TRQFR22U/610085" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 68,750 units; crawled last month; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "1 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.22 ohm, +/-1%, 1 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R22_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R22_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R25"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R25" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "YAGEO" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "PE2512FKF7W0R25L" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/yageo/PE2512FKF7W0R25L/16988882" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.48 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 6,898 units; crawled last month; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "2 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.25 ohm, +/-1%, 2 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R25_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R25_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R27"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R27" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "Vishay Dale" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "RCWE2512R270FKEA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/vishay-dale/RCWE2512R270FKEA/5767499" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 16,948 units; crawled 2 months ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "2 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.27 ohm, +/-1%, 2 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R27_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R27_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R33"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R33" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "Panasonic Industry" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "ERJ-1TRQFR33U" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/panasonic-industry/ERJ-1TRQFR33U/403179" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 18,118 units; crawled 4 weeks ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "1 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.33 ohm, +/-1%, 1 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R33_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R33_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R39"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R39" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "Eaton - Electronics Division" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "MFLA2512R3900FC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/eaton-electronics-division/MFLA2512R3900FC/16713662" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.65 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 7,896 units; crawled last month; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "1 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.39 ohm, +/-1%, 1 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R39_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R39_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R47"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R47" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "Panasonic Industry" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "ERJ-1TRQFR47U" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/panasonic-industry/ERJ-1TRQFR47U/613881" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 11,160 units; crawled last month; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "1 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.47 ohm, +/-1%, 1 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R47_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R47_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R5"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R5" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "Isabellenhuette USA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "VMS-R500-1.0-U" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/isabellenhuette-usa/VMS-R500-1-0-U/16837125" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 30,543 units; crawled 2 months ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "4 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.5 ohm, +/-1%, 4 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R5_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R5_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R56"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R56" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "Vishay Dale" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "RCWE2512R560FKEA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/vishay-dale/RCWE2512R560FKEA/2276527" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 11,475 units; crawled 3 months ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "2 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.56 ohm, +/-1%, 2 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R56_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R56_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R68"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R68" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "YAGEO" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "PT2512FK-7W0R68L" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/yageo/PT2512FK-7W0R68L/24623987" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.92 at qty 1, DigiKey US cut tape snapshot" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 3,633 units; crawled last month; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "2 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.68 ohm, +/-1%, 2 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R68_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R68_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R75"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R75" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "Panasonic Industry" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "ERJ-1TRQFR75U" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/panasonic-industry/ERJ-1TRQFR75U/613886" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 10,663 units; crawled last month; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "1 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.75 ohm, +/-1%, 1 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R75_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R75_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_0R82"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0R82" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "Panasonic Industry" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "ERJ-1TRQFR82U" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/panasonic-industry/ERJ-1TRQFR82U/613994" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 1,240 units; crawled 5 months ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "1 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "0.82 ohm, +/-1%, 1 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_0R82_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_0R82_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "R_2512_1R"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0) (hide yes))
+		(in_bom yes) (on_board yes)
+		(property "Reference" "R" (at 2.54 1.6606 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "1R" (at 2.54 -0.8794 0) (do_not_autoplace yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Manufacturer" "Panasonic Industry" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "ERJ-1TRQF1R0U" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/panasonic-industry/ERJ-1TRQF1R0U/613888" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed listing: 39,349 units; crawled 2 months ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "2512" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Wattage" "1 W" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Tolerance" "+/-1%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Description" "1 ohm, +/-1%, 1 W, 2512 two-terminal current-sense resistor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "R_2512_1R_0_1"
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.286) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_2512_1R_1_1"
+			(text "2512"
+				(at -0.508 2.54 900)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+	)
+)
