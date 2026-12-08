@@ -1,12 +1,13 @@
 # KiCad component libraries
 
-KiCad 10 symbol libraries for resistors, ceramic capacitors, LEDs, through-hole potentiometers, and TVS/ESD protection diodes. The symbols use standard KiCad footprints, so the standard footprint libraries should be enabled.
+KiCad 10 symbol libraries for resistors, ceramic capacitors, LEDs, through-hole potentiometers, ferrite beads, and TVS/ESD protection diodes. The symbols use standard KiCad footprints, so the standard footprint libraries should be enabled.
 
 | Folder | Contents |
 |---|---|
 | [RES_SYMBOL](RES_SYMBOL/) | 0201, 0402, and 0603 zigzag resistors, 0402 and 0603 box resistors, 2512 current-sense shunts, and 2.54 mm-pitch through-hole potentiometers |
 | [CAP_SYMBOL](CAP_SYMBOL/) | 0201, 0402, 0603, 0805, and 1210 ceramic capacitors, grouped by package and voltage, plus a dedicated 0402 50 V C0G/NP0 library |
 | [LED_SYMBOL](LED_SYMBOL/) | 0402 and 0603 LEDs with color-filled symbols |
+| [FB_SYMBOL](FB_SYMBOL/) | 0402 ferrite beads searchable by impedance, frequency, and manufacturer part number |
 | [TVS_SYMBOL](TVS_SYMBOL/) | Unidirectional, bidirectional, and rail-to-rail TVS/ESD protection for Ethernet, USB, RS-232, RS-485, CAN, and power rails |
 | [skills](skills/) | Instructions and a helper script for AI-assisted resistor and capacitor sourcing updates |
 
@@ -27,7 +28,7 @@ cd component_libs
 
 1. Open the [GitHub repository](https://github.com/ahmadarsh/component_libs).
 2. Select **Code → Download ZIP**.
-3. Extract the ZIP to a permanent folder, such as `Documents/KiCad/component_libs`. The root you choose should contain `RES_SYMBOL`, `CAP_SYMBOL`, `LED_SYMBOL`, `TVS_SYMBOL`, and `install`.
+3. Extract the ZIP to a permanent folder, such as `Documents/KiCad/component_libs`. The root you choose should contain `RES_SYMBOL`, `CAP_SYMBOL`, `LED_SYMBOL`, `FB_SYMBOL`, `TVS_SYMBOL`, and `install`.
 
 ## 2. Add all libraries in KiCad 10
 
@@ -38,6 +39,8 @@ cd component_libs
 5. Click **OK**. Press **A** on the schematic canvas and search for `R_0402_1k`, `C_0402_0p2pF_50V_C0G`, or `LED_0402_Blue`. For resistors available in two styles, check the library name before placing the symbol. If the chooser was already open or the entries are missing, close and reopen the Schematic Editor.
 
 If you registered these same libraries individually, use either those rows or the nested table to avoid duplicate nicknames. [KiCad 10 symbol library tables](https://docs.kicad.org/10.0/en/eeschema/eeschema.html#managing-symbol-libraries)
+
+For ferrite beads, search for `FB_220R_100_MHZ` or `BLM15EG221SH1D`. [Ferrite bead library guide](FB_SYMBOL/README.md)
 
 For TVS/ESD devices, search the symbol chooser by exact part number (`SM712.TCT`), working voltage (`TVS_24V`), or interface (`TVS_Interface_CAN`). The older application libraries stay enabled and are hidden in the chooser to avoid duplicate search results. [TVS library guide](TVS_SYMBOL/README.md)
 

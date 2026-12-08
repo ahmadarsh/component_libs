@@ -6,8 +6,8 @@ KiCad symbols for interface ESD, bus transients, and power-rail surge protection
 
 | Library | Symbols | Coverage |
 |---|---:|---|
-| [TVS_Unidirectional](TVS_Unidirectional.kicad_sym) | 33 | Unidirectional ESD protectors and power TVS diodes |
-| [TVS_Bidirectional](TVS_Bidirectional.kicad_sym) | 17 | Bidirectional protectors, including two asymmetric +12 V / -7 V RS-485 parts |
+| [TVS_Unidirectional](TVS_Unidirectional.kicad_sym) | 37 | Unidirectional ESD protectors and power TVS diodes |
+| [TVS_Bidirectional](TVS_Bidirectional.kicad_sym) | 31 | Bidirectional protectors, including two asymmetric +12 V / -7 V RS-485 parts |
 | [TVS_Rail_to_Rail](TVS_Rail_to_Rail.kicad_sym) | 1 | Ethernet protection array with a VCC rail clamp |
 
 | To find | Type in the KiCad symbol chooser |
@@ -20,6 +20,35 @@ KiCad symbols for interface ESD, bus transients, and power-rail surge protection
 | Asymmetric +12 V / -7 V standoff | `TVS_P12V_N7V` |
 
 Symbol IDs use `TVS_<working voltage>_<interface>_<part number>`. Decimal voltages use `p` in the ID, as in `TVS_5p5V_USB_TPD2E2U06DCKR`. The `Value` and `Manufacturer PN` fields carry the exact manufacturer part number. `TVS_Working_Voltage` and `TVS_Interface` provide dedicated fields for filtering and BOMs. The original `common_tvs_esd_*` files support existing schematic references.
+
+## Compact single-line interface protection
+
+Single-line ESD symbols place pin 1 at the top and pin 2 at the bottom on the 50 mil grid. Bidirectional devices use two filled triangles and unidirectional devices use one. Check wire connections if you update a previously placed horizontal symbol from the library. [Bidirectional preview](../preview/TVS_ESD_Bidirectional.svg), [unidirectional preview](../preview/TVS_ESD_Unidirectional.svg).
+
+Search by exact part number or by `TVS_Interface_0402` and an interface keyword. TI DPY parts use KiCad's `Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm`. Nexperia CAN parts use `Diode_SMD:D_SOD-882`. One device covers one conductor. For Ethernet, select the protection location and reference per the PHY and isolation design. For serial candidates, check the full signal swing and the transceiver's transient limits. The existing SM712 parts still provide asymmetric +12 V / -7 V RS-485 protection. The compact 24 V USB-PD part is for ESD on VBUS, and the Power TVS entries cover higher-energy surges.
+
+| Manufacturer PN | Standoff | Direction | Package | Application | Typical capacitance (pF) | DigiKey US indexed stock |
+|---|---|---|---|---|---:|---:|
+| [ESD351DPYR](https://www.ti.com/lit/ds/symlink/esd351.pdf) | 3.3 V | Unidirectional | DPY | USB 2.0 / GPIO | 1.8 | - |
+| [ESD321DPYR](https://www.ti.com/lit/ds/symlink/esd321.pdf) | 3.6 V | Unidirectional | DPY | USB 2.0 / GPIO | 0.9 | - |
+| [TPD1E04U04DPYR](https://www.ti.com/lit/ds/symlink/tpd1e04u04.pdf) | 3.6 V | Unidirectional | DPY | USB SuperSpeed / HDMI 2.0 | 0.5 | - |
+| [TPD1E05U06DPYR](https://www.ti.com/lit/ds/symlink/tpd1e05u06.pdf) | 5.5 V | Unidirectional | DPY | USB SuperSpeed / HDMI; single high-speed line | 0.5 | 134521 |
+| [TPD1E01B04DPYR](https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf) | +/-3.6 V | Bidirectional | DPY | USB Type-C data / HDMI / DisplayPort | 0.18 | 384285 |
+| [TPD1E1B04DPYR](https://www.ti.com/lit/ds/symlink/tpd1e1b04.pdf) | +/-3.6 V | Bidirectional | DPY | Ethernet PHY-side / USB 2.0 / LVDS | 1 | - |
+| [ESD451DPYR](https://www.ti.com/lit/ds/symlink/esd451.pdf) | +/-5.5 V | Bidirectional | DPY | USB SuperSpeed / HDMI / PCIe | 0.5 | 14465 |
+| [TPD1E10B09DPYR](https://www.ti.com/lit/ds/symlink/tpd1e10b09.pdf) | +/-9 V | Bidirectional | DPY | Bipolar serial I/O with up to +/-9 V operating swing | 10 | - |
+| [ESD501DPYR](https://www.ti.com/lit/ds/symlink/esd501.pdf) | +/-12 V | Bidirectional | DPY | Ethernet / high-speed interfaces / SerDes | 0.3 | 59 |
+| [ESD551DPYRQ1](https://www.ti.com/lit/ds/symlink/esd551-q1.pdf) | +/-12 V | Bidirectional | DPY | RS-485 / RS-422 / RS-232 / GPIO | 2.8 | 10000 |
+| [ESD601DPYR](https://www.ti.com/lit/ds/symlink/esd601.pdf) | +/-18 V | Bidirectional | DPY | High-speed I/O; bipolar serial screening candidate | 0.3 | - |
+| [ESD701DPYR](https://www.ti.com/lit/ds/symlink/esd701.pdf) | +/-24 V | Bidirectional | DPY | Ethernet / SerDes; bipolar serial screening candidate | 0.3 | - |
+| [ESD761DPYR](https://www.ti.com/lit/ds/symlink/esd761.pdf) | +/-24 V | Bidirectional | DPY | USB Power Delivery VBUS ESD; 24 V standoff | 1.1 | 11863 |
+| [ESD801DPYR](https://www.ti.com/lit/ds/symlink/esd801.pdf) | +/-36 V | Bidirectional | DPY | High-speed I/O; bipolar serial screening candidate | 0.3 | 3034 |
+| [PESD1CANFD24L-QYL](https://assets.nexperia.com/documents/data-sheet/PESD1CANFD24L-Q.pdf) | +/-24 V | Bidirectional | SOD882 | CAN / CAN FD, one bus line | 10 | - |
+| [PESD1CANFD30L-QYL](https://assets.nexperia.com/documents/data-sheet/PESD1CANFD30L-Q.pdf) | +/-30 V | Bidirectional | SOD882 | CAN / CAN FD, one bus line | 9.8 | - |
+| [PESD1CANFD33L-QYL](https://assets.nexperia.com/documents/data-sheet/PESD1CANFD33L-Q.pdf) | +/-33 V | Bidirectional | SOD882 | CAN / CAN FD, one bus line | 9.8 | - |
+| [PESD1CANFD36L-QYL](https://assets.nexperia.com/documents/data-sheet/PESD1CANFD36L-Q.pdf) | +/-36 V | Bidirectional | SOD882 | CAN / CAN FD, one bus line | 8.7 | - |
+
+Stock snapshots reviewed 2026-12-08. A dash indicates that a quantity was not recorded.
 
 VRWM is the reverse standoff voltage. For power rails, compare the TVS clamping voltage at the expected surge current with the downstream limit and use the rated pulse waveform. For RS-232, check the full positive and negative signal swing. For RS-485, SM712 parts use asymmetric +12 V / -7 V protection. For Ethernet, select the placement and reference ground per the PHY and isolation design. A four-channel array covers two differential pairs. Protect all four pairs when needed for gigabit Ethernet. USB data-line parts and VBUS protection have different electrical requirements.
 

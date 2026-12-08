@@ -1,0 +1,4612 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "kicad_symbol_editor")
+	(generator_version "10.0")
+	(symbol "FB_50R_100_MHZ"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FB"
+			(at -3.81 0.635 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "50R_100_MHZ"
+			(at 3.81 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/te-connectivity-passive-product/1-2176742-1/25589537"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0402 ferrite bead, 50 ohms at 100 MHz, 600 mA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "FB 0402 1005 ferrite bead EMI 1-2176742-1 50R 50ohm 100MHz 50R_100_MHZ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TE Connectivity" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "1-2176742-1" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0402" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance" "50 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Frequency" "100 MHz" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Rated Current" "600 mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "DCR Max" "0.15 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Distributor URL" "https://www.digikey.com/en/products/detail/te-connectivity-passive-product/1-2176742-1/25589537" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey does not stock this item; reviewed 2026-12-08" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "FB_50R_100_MHZ_0_1"
+			(polyline
+				(pts
+					(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 1.2954)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.27) (xy 0 -1.2192)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "FB_50R_100_MHZ_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "FB_56R_100_MHZ"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FB"
+			(at -3.81 0.635 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "56R_100_MHZ"
+			(at 3.81 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://product.tdk.com/en/search/emc/emc/beads/info?part_no=MMZ1005F560CT000"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0402 ferrite bead, 56 ohms at 100 MHz, 100 mA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "FB 0402 1005 ferrite bead EMI MMZ1005F560CT000 56R 56ohm 100MHz 56R_100_MHZ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "MMZ1005F560CT000" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0402" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance" "56 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Frequency" "100 MHz" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Rated Current" "100 mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "DCR Max" "0.70 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Distributor URL" "https://www.digikey.com/en/products?keywords=MMZ1005F560CT000" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "FB_56R_100_MHZ_0_1"
+			(polyline
+				(pts
+					(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 1.2954)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.27) (xy 0 -1.2192)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "FB_56R_100_MHZ_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "FB_60R_100_MHZ"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FB"
+			(at -3.81 0.635 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "60R_100_MHZ"
+			(at 3.81 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C160976.html"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0402 ferrite bead, 60 ohms at 100 MHz, 2500 mA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "FB 0402 1005 ferrite bead EMI BLM15PX600SN1D 60R 60ohm 100MHz 60R_100_MHZ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "BLM15PX600SN1D" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0402" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance" "60 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Frequency" "100 MHz" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Rated Current" "2500 mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "DCR Max" "0.032 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Distributor URL" "https://www.lcsc.com/product-detail/C160976.html" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "FB_60R_100_MHZ_0_1"
+			(polyline
+				(pts
+					(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 1.2954)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.27) (xy 0 -1.2192)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "FB_60R_100_MHZ_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "FB_68R_100_MHZ"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FB"
+			(at -3.81 0.635 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "68R_100_MHZ"
+			(at 3.81 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://product.tdk.com/en/search/emc/emc/beads/info?part_no=MMZ1005D680CT000"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0402 ferrite bead, 68 ohms at 100 MHz, 400 mA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "FB 0402 1005 ferrite bead EMI MMZ1005D680CT000 68R 68ohm 100MHz 68R_100_MHZ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "MMZ1005D680CT000" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0402" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance" "68 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Frequency" "100 MHz" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Rated Current" "400 mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "DCR Max" "0.38 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Distributor URL" "https://www.digikey.com/en/products?keywords=MMZ1005D680CT000" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "FB_68R_100_MHZ_0_1"
+			(polyline
+				(pts
+					(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 1.2954)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.27) (xy 0 -1.2192)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "FB_68R_100_MHZ_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "FB_70R_100_MHZ"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FB"
+			(at -3.81 0.635 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "70R_100_MHZ"
+			(at 3.81 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C85814.html"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0402 ferrite bead, 70 ohms at 100 MHz, 600 mA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "FB 0402 1005 ferrite bead EMI BLM15AG700SN1D 70R 70ohm 100MHz 70R_100_MHZ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "BLM15AG700SN1D" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0402" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance" "70 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Frequency" "100 MHz" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Rated Current" "600 mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "DCR Max" "0.15 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Distributor URL" "https://www.lcsc.com/product-detail/C85814.html" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "FB_70R_100_MHZ_0_1"
+			(polyline
+				(pts
+					(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 1.2954)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.27) (xy 0 -1.2192)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "FB_70R_100_MHZ_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "FB_75R_100_MHZ"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FB"
+			(at -3.81 0.635 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "75R_100_MHZ"
+			(at 3.81 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.com/en/products/base-product/murata-electronics/490/BLM15BD/178191"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0402 ferrite bead, 75 ohms at 100 MHz, 300 mA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "FB 0402 1005 ferrite bead EMI BLM15BD750SN1D 75R 75ohm 100MHz 75R_100_MHZ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "BLM15BD750SN1D" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0402" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance" "75 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Frequency" "100 MHz" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Rated Current" "300 mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "DCR Max" "0.20 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Distributor URL" "https://www.digikey.com/en/products/base-product/murata-electronics/490/BLM15BD/178191" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "FB_75R_100_MHZ_0_1"
+			(polyline
+				(pts
+					(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 1.2954)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.27) (xy 0 -1.2192)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "FB_75R_100_MHZ_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "FB_80R_100_MHZ"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FB"
+			(at -3.81 0.635 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "80R_100_MHZ"
+			(at 3.81 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C237347.html"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0402 ferrite bead, 80 ohms at 100 MHz, 1500 mA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "FB 0402 1005 ferrite bead EMI BLM15PD800SN1D 80R 80ohm 100MHz 80R_100_MHZ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "BLM15PD800SN1D" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0402" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance" "80 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Frequency" "100 MHz" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Rated Current" "1500 mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "DCR Max" "0.070 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Distributor URL" "https://www.lcsc.com/product-detail/C237347.html" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "FB_80R_100_MHZ_0_1"
+			(polyline
+				(pts
+					(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 1.2954)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.27) (xy 0 -1.2192)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "FB_80R_100_MHZ_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "FB_100R_100_MHZ"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FB"
+			(at -3.81 0.635 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100R_100_MHZ"
+			(at 3.81 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C124089.html"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0402 ferrite bead, 100 ohms at 100 MHz, 900 mA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "FB 0402 1005 ferrite bead EMI CBW100505U101T 100R 100ohm 100MHz 100R_100_MHZ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Fenghua Advanced Technology" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "CBW100505U101T" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0402" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance" "100 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Frequency" "100 MHz" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Rated Current" "900 mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "DCR Max" "0.20 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Distributor URL" "https://www.lcsc.com/product-detail/C124089.html" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "FB_100R_100_MHZ_0_1"
+			(polyline
+				(pts
+					(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 1.2954)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.27) (xy 0 -1.2192)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "FB_100R_100_MHZ_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "FB_120R_100_MHZ"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FB"
+			(at -3.81 0.635 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "120R_100_MHZ"
+			(at 3.81 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/products/productdata/8799740887070/QNFA9136.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0402 ferrite bead, 120 ohms at 100 MHz, 1500 mA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "FB 0402 1005 ferrite bead EMI BLM15EG121SH1D 120R 120ohm 100MHz 120R_100_MHZ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "BLM15EG121SH1D" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0402" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance" "120 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Frequency" "100 MHz" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Rated Current" "1500 mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "DCR Max" "0.095 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Distributor URL" "https://www.murata.com/products/productdata/8799740887070/QNFA9136.pdf" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "FB_120R_100_MHZ_0_1"
+			(polyline
+				(pts
+					(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 1.2954)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.27) (xy 0 -1.2192)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "FB_120R_100_MHZ_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "FB_150R_100_MHZ"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FB"
+			(at -3.81 0.635 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "150R_100_MHZ"
+			(at 3.81 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://product.tdk.com/en/search/emc/emc/beads/info?part_no=MMZ1005AFZ151VT000"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0402 ferrite bead, 150 ohms at 100 MHz, 200 mA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "FB 0402 1005 ferrite bead EMI MMZ1005AFZ151VT000 150R 150ohm 100MHz 150R_100_MHZ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "MMZ1005AFZ151VT000" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0402" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance" "150 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Frequency" "100 MHz" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Rated Current" "200 mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "DCR Max" "1.30 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Distributor URL" "https://www.digikey.com/en/products?keywords=MMZ1005AFZ151VT000" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "FB_150R_100_MHZ_0_1"
+			(polyline
+				(pts
+					(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 1.2954)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.27) (xy 0 -1.2192)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "FB_150R_100_MHZ_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "FB_180R_100_MHZ"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FB"
+			(at -3.81 0.635 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "180R_100_MHZ"
+			(at 3.81 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/murata-electronics/BLM15PX181SN1D/4421096"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0402 ferrite bead, 180 ohms at 100 MHz, 1500 mA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "FB 0402 1005 ferrite bead EMI BLM15PX181SN1D 180R 180ohm 100MHz 180R_100_MHZ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "BLM15PX181SN1D" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0402" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance" "180 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Frequency" "100 MHz" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Rated Current" "1500 mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "DCR Max" "0.09 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Distributor URL" "https://www.digikey.com/en/products/detail/murata-electronics/BLM15PX181SN1D/4421096" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "FB_180R_100_MHZ_0_1"
+			(polyline
+				(pts
+					(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 1.2954)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.27) (xy 0 -1.2192)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "FB_180R_100_MHZ_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "FB_220R_100_MHZ"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FB"
+			(at -3.81 0.635 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "220R_100_MHZ"
+			(at 3.81 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/products/productdata/8799740887070/QNFA9136.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0402 ferrite bead, 220 ohms at 100 MHz, 700 mA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "FB 0402 1005 ferrite bead EMI BLM15EG221SH1D 220R 220ohm 100MHz 220R_100_MHZ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "BLM15EG221SH1D" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0402" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance" "220 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Frequency" "100 MHz" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Rated Current" "700 mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "DCR Max" "0.28 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Distributor URL" "https://www.digikey.com/en/products/detail/murata-electronics/BLM15EG221SH1D/7798417" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed stock: 120071 units; reviewed 2026-12-08" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "FB_220R_100_MHZ_0_1"
+			(polyline
+				(pts
+					(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 1.2954)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.27) (xy 0 -1.2192)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "FB_220R_100_MHZ_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "FB_240R_100_MHZ"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FB"
+			(at -3.81 0.635 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "240R_100_MHZ"
+			(at 3.81 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://product.tdk.com/en/search/emc/emc/beads/info?part_no=MMZ1005S241CT000"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0402 ferrite bead, 240 ohms at 100 MHz, 400 mA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "FB 0402 1005 ferrite bead EMI MMZ1005S241CT000 240R 240ohm 100MHz 240R_100_MHZ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "MMZ1005S241CT000" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0402" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance" "240 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Frequency" "100 MHz" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Rated Current" "400 mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "DCR Max" "0.28 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Distributor URL" "https://www.lcsc.com/product-detail/C87549.html" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "FB_240R_100_MHZ_0_1"
+			(polyline
+				(pts
+					(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 1.2954)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.27) (xy 0 -1.2192)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "FB_240R_100_MHZ_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "FB_300R_100_MHZ"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FB"
+			(at -3.81 0.635 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "300R_100_MHZ"
+			(at 3.81 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C124086.html"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0402 ferrite bead, 300 ohms at 100 MHz, 400 mA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "FB 0402 1005 ferrite bead EMI CBW100505U301T 300R 300ohm 100MHz 300R_100_MHZ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Fenghua Advanced Technology" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "CBW100505U301T" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0402" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance" "300 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Frequency" "100 MHz" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Rated Current" "400 mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "DCR Max" "0.40 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Distributor URL" "https://www.lcsc.com/product-detail/C124086.html" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "FB_300R_100_MHZ_0_1"
+			(polyline
+				(pts
+					(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 1.2954)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.27) (xy 0 -1.2192)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "FB_300R_100_MHZ_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "FB_330R_100_MHZ"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FB"
+			(at -3.81 0.635 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330R_100_MHZ"
+			(at 3.81 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C160975.html"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0402 ferrite bead, 330 ohms at 100 MHz, 1200 mA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "FB 0402 1005 ferrite bead EMI BLM15PX331SN1D 330R 330ohm 100MHz 330R_100_MHZ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "BLM15PX331SN1D" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0402" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance" "330 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Frequency" "100 MHz" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Rated Current" "1200 mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "DCR Max" "0.15 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Distributor URL" "https://www.lcsc.com/product-detail/C160975.html" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "FB_330R_100_MHZ_0_1"
+			(polyline
+				(pts
+					(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 1.2954)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.27) (xy 0 -1.2192)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "FB_330R_100_MHZ_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "FB_470R_100_MHZ"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FB"
+			(at -3.81 0.635 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470R_100_MHZ"
+			(at 3.81 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/en-us/products/emc/emifil/overview/lineup/bl/lineup/chip-ferrite-beads"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0402 ferrite bead, 470 ohms at 100 MHz, 1000 mA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "FB 0402 1005 ferrite bead EMI BLM15PX471SN1D 470R 470ohm 100MHz 470R_100_MHZ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "BLM15PX471SN1D" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0402" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance" "470 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Frequency" "100 MHz" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Rated Current" "1000 mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "DCR Max" "0.20 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Distributor URL" "https://www.murata.com/en-us/products/emc/emifil/overview/lineup/bl/lineup/chip-ferrite-beads" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "FB_470R_100_MHZ_0_1"
+			(polyline
+				(pts
+					(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 1.2954)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.27) (xy 0 -1.2192)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "FB_470R_100_MHZ_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "FB_600R_100_MHZ"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FB"
+			(at -3.81 0.635 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "600R_100_MHZ"
+			(at 3.81 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/murata-electronics/BLM15PX601SN1D/4421102"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0402 ferrite bead, 600 ohms at 100 MHz, 900 mA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "FB 0402 1005 ferrite bead EMI BLM15PX601SN1D 600R 600ohm 100MHz 600R_100_MHZ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "BLM15PX601SN1D" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0402" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance" "600 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Frequency" "100 MHz" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Rated Current" "900 mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "DCR Max" "0.23 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Distributor URL" "https://www.digikey.com/en/products/detail/murata-electronics/BLM15PX601SN1D/4421102" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "FB_600R_100_MHZ_0_1"
+			(polyline
+				(pts
+					(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 1.2954)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.27) (xy 0 -1.2192)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "FB_600R_100_MHZ_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "FB_1K_100_MHZ"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FB"
+			(at -3.81 0.635 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1K_100_MHZ"
+			(at 3.81 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C85815.html"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0402 ferrite bead, 1000 ohms at 100 MHz, 350 mA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "FB 0402 1005 ferrite bead EMI BLM15AX102SN1D 1K 1000ohm 100MHz 1K_100_MHZ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "BLM15AX102SN1D" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0402" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance" "1000 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Frequency" "100 MHz" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Rated Current" "350 mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "DCR Max" "0.49 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Distributor URL" "https://www.lcsc.com/product-detail/C85815.html" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "FB_1K_100_MHZ_0_1"
+			(polyline
+				(pts
+					(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 1.2954)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.27) (xy 0 -1.2192)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "FB_1K_100_MHZ_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "FB_1K5_100_MHZ"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FB"
+			(at -3.81 0.635 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1K5_100_MHZ"
+			(at 3.81 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.com/en/products/base-product/murata-electronics/490/BLM15BD/178191"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0402 ferrite bead, 1500 ohms at 100 MHz, 190 mA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "FB 0402 1005 ferrite bead EMI BLM15BD152SN1D 1K5 1500ohm 100MHz 1K5_100_MHZ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "BLM15BD152SN1D" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0402" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance" "1500 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Frequency" "100 MHz" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Rated Current" "190 mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "DCR Max" "1.00 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Distributor URL" "https://www.digikey.com/en/products/base-product/murata-electronics/490/BLM15BD/178191" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "FB_1K5_100_MHZ_0_1"
+			(polyline
+				(pts
+					(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 1.2954)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.27) (xy 0 -1.2192)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "FB_1K5_100_MHZ_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "FB_1K8_100_MHZ"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FB"
+			(at -3.81 0.635 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1K8_100_MHZ"
+			(at 3.81 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/murata-electronics/BLM15BX182SN1D/4421090"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0402 ferrite bead, 1800 ohms at 100 MHz, 250 mA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "FB 0402 1005 ferrite bead EMI BLM15BX182SN1D 1K8 1800ohm 100MHz 1K8_100_MHZ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "BLM15BX182SN1D" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0402" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance" "1800 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Frequency" "100 MHz" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Rated Current" "250 mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "DCR Max" "0.90 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Distributor URL" "https://www.digikey.com/en/products/detail/murata-electronics/BLM15BX182SN1D/4421090" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US indexed stock: 395 units; reviewed 2026-12-08" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "FB_1K8_100_MHZ_0_1"
+			(polyline
+				(pts
+					(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 1.2954)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.27) (xy 0 -1.2192)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "FB_1K8_100_MHZ_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "FB_2K2_100_MHZ"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FB"
+			(at -3.81 0.635 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2K2_100_MHZ"
+			(at 3.81 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://product.tdk.com/en/search/emc/emc/beads/info?part_no=MMZ1005A222ETD25"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0402 ferrite bead, 2200 ohms at 100 MHz, 150 mA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "FB 0402 1005 ferrite bead EMI MMZ1005A222ETD25 2K2 2200ohm 100MHz 2K2_100_MHZ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "MMZ1005A222ETD25" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0402" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance" "2200 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Frequency" "100 MHz" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Rated Current" "150 mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "DCR Max" "2.2 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Distributor URL" "https://www.digikey.com/en/products?keywords=MMZ1005A222ETD25" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey indexed stock: 36907 units; reviewed 2026-12-08" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "FB_2K2_100_MHZ_0_1"
+			(polyline
+				(pts
+					(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 1.2954)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.27) (xy 0 -1.2192)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "FB_2K2_100_MHZ_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "FB_2K3_1000_MHZ"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FB"
+			(at -3.81 0.635 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2K3_1000_MHZ"
+			(at 3.81 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://product.tdk.com/en/search/emc/emc/beads/info?part_no=MMZ1005A152ETD25"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0402 ferrite bead, 2300 ohms at 1000 MHz, 230 mA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "FB 0402 1005 ferrite bead EMI MMZ1005A152ETD25 2K3 2300ohm 1000MHz 2K3_1000_MHZ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "MMZ1005A152ETD25" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0402" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance" "2300 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Frequency" "1000 MHz" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Rated Current" "230 mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "DCR Max" "1.6 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Distributor URL" "https://www.digikey.com/en/products?keywords=MMZ1005A152ETD25" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance at 100 MHz" "1500 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "FB_2K3_1000_MHZ_0_1"
+			(polyline
+				(pts
+					(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 1.2954)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.27) (xy 0 -1.2192)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "FB_2K3_1000_MHZ_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "FB_2K7_1000_MHZ"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FB"
+			(at -3.81 0.635 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2K7_1000_MHZ"
+			(at 3.81 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://product.tdk.com/en/search/emc/emc/beads/info?part_no=MMZ1005A182ETD25"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0402 ferrite bead, 2700 ohms at 1000 MHz, 200 mA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "FB 0402 1005 ferrite bead EMI MMZ1005A182ETD25 2K7 2700ohm 1000MHz 2K7_1000_MHZ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "MMZ1005A182ETD25" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0402" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance" "2700 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Frequency" "1000 MHz" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Rated Current" "200 mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "DCR Max" "2.1 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Distributor URL" "https://www.digikey.com/en/products?keywords=MMZ1005A182ETD25" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance at 100 MHz" "1800 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "FB_2K7_1000_MHZ_0_1"
+			(polyline
+				(pts
+					(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 1.2954)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.27) (xy 0 -1.2192)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "FB_2K7_1000_MHZ_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "FB_3K_1000_MHZ"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FB"
+			(at -3.81 0.635 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3K_1000_MHZ"
+			(at 3.81 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://product.tdk.com/en/search/emc/emc/beads/info?part_no=MMZ1005A222ETD25"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0402 ferrite bead, 3000 ohms at 1000 MHz, 150 mA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "FB 0402 1005 ferrite bead EMI MMZ1005A222ETD25 3K 3000ohm 1000MHz 3K_1000_MHZ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "MMZ1005A222ETD25" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0402" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance" "3000 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Frequency" "1000 MHz" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Rated Current" "150 mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "DCR Max" "2.2 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Distributor URL" "https://www.digikey.com/en/products?keywords=MMZ1005A222ETD25" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey indexed stock: 36907 units; reviewed 2026-12-08" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance at 100 MHz" "2200 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "FB_3K_1000_MHZ_0_1"
+			(polyline
+				(pts
+					(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 1.2954)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.27) (xy 0 -1.2192)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "FB_3K_1000_MHZ_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "FB_3K2_1000_MHZ"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FB"
+			(at -3.81 0.635 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3K2_1000_MHZ"
+			(at 3.81 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://product.tdk.com/en/search/emc/emc/beads/info?part_no=MMZ1005F181ETD25"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0402 ferrite bead, 3200 ohms at 1000 MHz, 200 mA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "FB 0402 1005 ferrite bead EMI MMZ1005F181ETD25 3K2 3200ohm 1000MHz 3K2_1000_MHZ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "MMZ1005F181ETD25" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0402" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance" "3200 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Frequency" "1000 MHz" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Rated Current" "200 mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "DCR Max" "1.6 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Distributor URL" "https://www.digikey.com/en/products?keywords=MMZ1005F181ETD25" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance at 100 MHz" "180 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "FB_3K2_1000_MHZ_0_1"
+			(polyline
+				(pts
+					(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 1.2954)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.27) (xy 0 -1.2192)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "FB_3K2_1000_MHZ_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "FB_5K_1000_MHZ"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FB"
+			(at -3.81 0.635 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5K_1000_MHZ"
+			(at 3.81 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://product.tdk.com/en/search/emc/emc/beads/info?part_no=MMZ1005F221ET000"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0402 ferrite bead, 5000 ohms at 1000 MHz, 150 mA"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "FB 0402 1005 ferrite bead EMI MMZ1005F221ET000 5K 5000ohm 1000MHz 5K_1000_MHZ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "MMZ1005F221ET000" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Package" "0402" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance" "5000 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Frequency" "1000 MHz" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Rated Current" "150 mA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "DCR Max" "2.3 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Distributor URL" "https://www.digikey.com/en/products/detail/tdk/MMZ1005F221ET000/7392934" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey indexed stock: 23690 units; reviewed 2026-12-08" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Impedance at 100 MHz" "220 ohm" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(symbol "FB_5K_1000_MHZ_0_1"
+			(polyline
+				(pts
+					(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 1.2954)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.27) (xy 0 -1.2192)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "FB_5K_1000_MHZ_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)

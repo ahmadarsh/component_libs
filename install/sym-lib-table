@@ -62,4 +62,5 @@
   (lib (name "TVS_Bidirectional") (type "KiCad") (uri "${COMPONENT_LIBS_ROOT}/TVS_SYMBOL/TVS_Bidirectional.kicad_sym") (options "") (descr ""))
   (lib (name "TVS_Rail_to_Rail") (type "KiCad") (uri "${COMPONENT_LIBS_ROOT}/TVS_SYMBOL/TVS_Rail_to_Rail.kicad_sym") (options "") (descr ""))
   (lib (name "TVS_Unidirectional") (type "KiCad") (uri "${COMPONENT_LIBS_ROOT}/TVS_SYMBOL/TVS_Unidirectional.kicad_sym") (options "") (descr ""))
+  (lib (name "FB_IMP_FREQ") (type "KiCad") (uri "${COMPONENT_LIBS_ROOT}/FB_SYMBOL/FB_IMP_FREQ.kicad_sym") (options "") (descr ""))
 )
