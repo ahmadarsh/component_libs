@@ -43,7 +43,7 @@
 		(property "Manufacturer PN" "C2012X7R1E474K125AA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X7R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.18 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0805" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -188,7 +188,7 @@
 		(property "Manufacturer PN" "C2012X5R1E684K125AA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.22 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0805" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -333,7 +333,7 @@
 		(property "Manufacturer PN" "C2012X7R1E684K125AB" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X7R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.26 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0805" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -478,7 +478,7 @@
 		(property "Manufacturer PN" "C2012X5R1E105K085AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.19 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0805" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -623,7 +623,7 @@
 		(property "Manufacturer PN" "C2012X6S1E105K085AB" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X6S" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.24 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0805" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -768,7 +768,7 @@
 		(property "Manufacturer PN" "C2012X7R1E105K085AB" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X7R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.26 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0805" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -913,7 +913,7 @@
 		(property "Manufacturer PN" "C2012X5R1E155K085AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.26 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0805" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -1017,151 +1017,6 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "C_0805_1p5uF_25V_X6S"
-		(pin_numbers
-			(hide yes)
-		)
-		(pin_names
-			(offset 0.254)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "C"
-			(at 0.254 2.032 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1.5uF"
-			(at 0.254 -2.286 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "1.5uF, 25 V, X6S, +/-10%, 0805 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X6S1E155K125AB" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Manufacturer PN" "C2012X6S1E155K125AB" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Dielectric" "X6S" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Package" "0805" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
-		(property "Voltage" "25V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
-		(property "ki_keywords" "cap capacitor"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "C_0805_1p5uF_25V_X6S_0_1"
-			(polyline
-				(pts
-					(xy -2.032 0.762) (xy 2.032 0.762)
-				)
-				(stroke
-					(width 0.508)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.032 -0.762) (xy 2.032 -0.762)
-				)
-				(stroke
-					(width 0.508)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(symbol "C_0805_1p5uF_25V_X6S_1_1"
-			(text "0805 25V"
-				(at 0 0 0)
-				(effects
-					(font
-						(face "Arial Narrow")
-						(size 0.635 0.635)
-						(thickness 0.127)
-						(bold yes)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 3.81 270)
-				(length 2.794)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -3.81 90)
-				(length 2.794)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
 	(symbol "C_0805_1p5uF_25V_X7R"
 		(pin_numbers
 			(hide yes)
@@ -1203,7 +1058,7 @@
 		(property "Manufacturer PN" "C2012X7R1E155K125AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X7R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.28 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0805" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -1348,7 +1203,7 @@
 		(property "Manufacturer PN" "C2012X5R1E225K085AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.22 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0805" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -1493,7 +1348,7 @@
 		(property "Manufacturer PN" "C2012X6S1E225K085AB" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X6S" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.39 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0805" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -1638,7 +1493,7 @@
 		(property "Manufacturer PN" "C2012X7R1E225K085AB" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X7R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.42 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0805" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -1742,151 +1597,6 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "C_0805_3p3uF_25V_X5R"
-		(pin_numbers
-			(hide yes)
-		)
-		(pin_names
-			(offset 0.254)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "C"
-			(at 0.254 2.032 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "3.3uF"
-			(at 0.254 -2.286 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "3.3uF, 25 V, X5R, +/-10%, 0805 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X5R1E335K085AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Manufacturer PN" "C2012X5R1E335K085AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Package" "0805" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
-		(property "Voltage" "25V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
-		(property "ki_keywords" "cap capacitor"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "C_0805_3p3uF_25V_X5R_0_1"
-			(polyline
-				(pts
-					(xy -2.032 0.762) (xy 2.032 0.762)
-				)
-				(stroke
-					(width 0.508)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.032 -0.762) (xy 2.032 -0.762)
-				)
-				(stroke
-					(width 0.508)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(symbol "C_0805_3p3uF_25V_X5R_1_1"
-			(text "0805 25V"
-				(at 0 0 0)
-				(effects
-					(font
-						(face "Arial Narrow")
-						(size 0.635 0.635)
-						(thickness 0.127)
-						(bold yes)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 3.81 270)
-				(length 2.794)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -3.81 90)
-				(length 2.794)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
 	(symbol "C_0805_3p3uF_25V_X6S"
 		(pin_numbers
 			(hide yes)
@@ -1928,7 +1638,7 @@
 		(property "Manufacturer PN" "C2012X6S1E335K125AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X6S" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.53 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0805" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -2073,7 +1783,7 @@
 		(property "Manufacturer PN" "C2012X7R1E335K125AB" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X7R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.50 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0805" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -2218,7 +1928,7 @@
 		(property "Manufacturer PN" "C2012X5R1E475K085AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.55 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0805" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -2363,12 +2073,12 @@
 		(property "Manufacturer PN" "C2012X6S1E475K125AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X6S" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.55 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0805" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
 		(property "Voltage" "25V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
-		(property "ki_keywords" "cap capacitor"
+		(property "ki_keywords" "cap capacitor replaces C_0805_4p7uF_10V_X6S"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2503,12 +2213,12 @@
 		)
 		(property "Description" "4.7uF, 25 V, X7R, +/-10%, 0805 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7R1E475K125AB" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=CGA4J1X7R1E475K125AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Manufacturer PN" "C2012X7R1E475K125AB" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "CGA4J1X7R1E475K125AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X7R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.55 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0805" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -2653,7 +2363,7 @@
 		(property "Manufacturer PN" "C2012X5R1E685K125AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.64 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0805" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -2757,151 +2467,6 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "C_0805_10uF_25V_X5R"
-		(pin_numbers
-			(hide yes)
-		)
-		(pin_names
-			(offset 0.254)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "C"
-			(at 0.254 2.032 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 0.254 -2.286 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "10uF, 25 V, X5R, +/-10%, 0805 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X5R1E106K085AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Manufacturer PN" "C2012X5R1E106K085AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Package" "0805" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
-		(property "Voltage" "25V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
-		(property "ki_keywords" "cap capacitor"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "C_0805_10uF_25V_X5R_0_1"
-			(polyline
-				(pts
-					(xy -2.032 0.762) (xy 2.032 0.762)
-				)
-				(stroke
-					(width 0.508)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.032 -0.762) (xy 2.032 -0.762)
-				)
-				(stroke
-					(width 0.508)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(symbol "C_0805_10uF_25V_X5R_1_1"
-			(text "0805 25V"
-				(at 0 0 0)
-				(effects
-					(font
-						(face "Arial Narrow")
-						(size 0.635 0.635)
-						(thickness 0.127)
-						(bold yes)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 3.81 270)
-				(length 2.794)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -3.81 90)
-				(length 2.794)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
 	(symbol "C_0805_10uF_25V_X7S"
 		(pin_numbers
 			(hide yes)
@@ -2943,12 +2508,12 @@
 		(property "Manufacturer PN" "C2012X7S1E106K125AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X7S" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.59 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0805" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
 		(property "Voltage" "25V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
-		(property "ki_keywords" "cap capacitor"
+		(property "ki_keywords" "cap capacitor replaces C_0805_10uF_25V_X5R"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3088,7 +2653,7 @@
 		(property "Manufacturer PN" "C2012X5R1E156M125AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-20%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.63 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0805" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -3238,7 +2803,7 @@
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0805" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
 		(property "Voltage" "25V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
-		(property "Sourcing Status" "DigiKey US indexed listing: 25,362 units; crawled 2 months ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US 2026-12-17, Zero stock, no verified substitute" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "ki_keywords" "cap capacitor"
 			(at 0 0 0)
 			(show_name no)

@@ -43,7 +43,7 @@
 		(property "Manufacturer PN" "C1005X7R1C103K050BA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X7R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.10 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0402" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -147,151 +147,6 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "C_0402_15nF_16V_X5R"
-		(pin_numbers
-			(hide yes)
-		)
-		(pin_names
-			(offset 0.254)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "C"
-			(at 0.254 2.032 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "15nF"
-			(at 0.254 -2.286 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "15nF, 16V, X5R, +/-10%, 0402 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1005X5R1C153K050BA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Manufacturer PN" "C1005X5R1C153K050BA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Package" "0402" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
-		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
-		(property "ki_keywords" "cap capacitor"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "C_0402_15nF_16V_X5R_0_1"
-			(polyline
-				(pts
-					(xy -2.032 0.762) (xy 2.032 0.762)
-				)
-				(stroke
-					(width 0.508)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.032 -0.762) (xy 2.032 -0.762)
-				)
-				(stroke
-					(width 0.508)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(symbol "C_0402_15nF_16V_X5R_1_1"
-			(text "0402 16V"
-				(at 0 0 0)
-				(effects
-					(font
-						(face "Arial Narrow")
-						(size 0.635 0.635)
-						(thickness 0.127)
-						(bold yes)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 3.81 270)
-				(length 2.794)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -3.81 90)
-				(length 2.794)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
 	(symbol "C_0402_22nF_16V_X5R"
 		(pin_numbers
 			(hide yes)
@@ -333,7 +188,7 @@
 		(property "Manufacturer PN" "C1005X5R1C223K050BA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.10 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0402" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -473,12 +328,12 @@
 		)
 		(property "Description" "33nF, 16V, X5R, +/-10%, 0402 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1005X5R1C333K050BA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=CGA2B2X5R1C333K050BA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Manufacturer PN" "C1005X5R1C333K050BA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "CGA2B2X5R1C333K050BA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.10 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0402" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -623,7 +478,7 @@
 		(property "Manufacturer PN" "C1005X5R1C473K050BA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.10 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0402" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -768,7 +623,7 @@
 		(property "Manufacturer PN" "C1005X7R1C473K050BC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X7R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.10 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0402" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -908,17 +763,17 @@
 		)
 		(property "Description" "68nF, 16V, X5R, +/-10%, 0402 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1005X5R1C683K050BA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=CGA2B2X5R1C683K050BA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Manufacturer PN" "C1005X5R1C683K050BA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "CGA2B2X5R1C683K050BA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.11 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0402" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
 		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
-		(property "ki_keywords" "cap capacitor"
+		(property "ki_keywords" "cap capacitor replaces C_0402_68nF_10V_X5R"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1053,12 +908,12 @@
 		)
 		(property "Description" "68nF, 16V, X7R, +/-10%, 0402 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1005X7R1C683K050BC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=CGA2B1X7R1C683K050BC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Manufacturer PN" "C1005X7R1C683K050BC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "CGA2B1X7R1C683K050BC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X7R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.10 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0402" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -1203,7 +1058,7 @@
 		(property "Manufacturer PN" "C1005X5R1C104K050BA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.10 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0402" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -1348,12 +1203,12 @@
 		(property "Manufacturer PN" "GRM155R71C104KA88D" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X7R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.10 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "CC0402KRX7R7BB104" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "CL05B104KO3LNNC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0402" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
 		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
-		(property "ki_keywords" "cap capacitor"
+		(property "ki_keywords" "cap capacitor replaces C_0402_100nF_4V_X6S"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1493,7 +1348,7 @@
 		(property "Manufacturer PN" "C1005X5R1C154K050BB" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.14 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0402" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -1638,7 +1493,7 @@
 		(property "Manufacturer PN" "C1005X6S1C154K050BB" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X6S" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.14 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0402" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -1783,7 +1638,7 @@
 		(property "Manufacturer PN" "C1005X7R1C154K050BC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X7R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.13 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0402" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -1928,7 +1783,7 @@
 		(property "Manufacturer PN" "C1005X5R1C224K050BB" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.11 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0402" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -2032,151 +1887,6 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "C_0402_220nF_16V_X7R"
-		(pin_numbers
-			(hide yes)
-		)
-		(pin_names
-			(offset 0.254)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "C"
-			(at 0.254 2.032 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "220nF"
-			(at 0.254 -2.286 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "220nF, 16V, X7R, +/-10%, 0402 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1005X7R1C224K050BC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Manufacturer PN" "C1005X7R1C224K050BC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Dielectric" "X7R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Package" "0402" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
-		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
-		(property "ki_keywords" "cap capacitor"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "C_0402_220nF_16V_X7R_0_1"
-			(polyline
-				(pts
-					(xy -2.032 0.762) (xy 2.032 0.762)
-				)
-				(stroke
-					(width 0.508)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.032 -0.762) (xy 2.032 -0.762)
-				)
-				(stroke
-					(width 0.508)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(symbol "C_0402_220nF_16V_X7R_1_1"
-			(text "0402 16V"
-				(at 0 0 0)
-				(effects
-					(font
-						(face "Arial Narrow")
-						(size 0.635 0.635)
-						(thickness 0.127)
-						(bold yes)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 3.81 270)
-				(length 2.794)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -3.81 90)
-				(length 2.794)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
 	(symbol "C_0402_330nF_16V_X7S"
 		(pin_numbers
 			(hide yes)
@@ -2218,7 +1928,7 @@
 		(property "Manufacturer PN" "C1005X7S1C334K050BC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X7S" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.18 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0402" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -2322,151 +2032,6 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "C_0402_470nF_16V_X6S"
-		(pin_numbers
-			(hide yes)
-		)
-		(pin_names
-			(offset 0.254)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "C"
-			(at 0.254 2.032 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "470nF"
-			(at 0.254 -2.286 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "470nF, 16V, X6S, +/-20%, 0402 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1005X6S1C474M050BC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Manufacturer PN" "C1005X6S1C474M050BC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Dielectric" "X6S" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Tolerance" "+/-20%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Package" "0402" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
-		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
-		(property "ki_keywords" "cap capacitor"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "C_0402_470nF_16V_X6S_0_1"
-			(polyline
-				(pts
-					(xy -2.032 0.762) (xy 2.032 0.762)
-				)
-				(stroke
-					(width 0.508)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.032 -0.762) (xy 2.032 -0.762)
-				)
-				(stroke
-					(width 0.508)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(symbol "C_0402_470nF_16V_X6S_1_1"
-			(text "0402 16V"
-				(at 0 0 0)
-				(effects
-					(font
-						(face "Arial Narrow")
-						(size 0.635 0.635)
-						(thickness 0.127)
-						(bold yes)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 3.81 270)
-				(length 2.794)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -3.81 90)
-				(length 2.794)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
 	(symbol "C_0402_470nF_16V_X7S"
 		(pin_numbers
 			(hide yes)
@@ -2503,17 +2068,17 @@
 		)
 		(property "Description" "470nF, 16V, X7S, +/-10%, 0402 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1005X7S1C474K050BC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=CGA2B1X7S1C474K050BC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Manufacturer PN" "C1005X7S1C474K050BC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "CGA2B1X7S1C474K050BC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X7S" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.26 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0402" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
 		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
-		(property "ki_keywords" "cap capacitor"
+		(property "ki_keywords" "cap capacitor replaces C_0402_470nF_16V_X6S"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2653,7 +2218,7 @@
 		(property "Manufacturer PN" "C1005X5R1C684K050BC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.13 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0402" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -2938,12 +2503,12 @@
 		)
 		(property "Description" "1uF, 16V, X6S, +/-10%, 0402 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1005X6S1C105K050BC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1005X6S1C105K050EC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Manufacturer PN" "C1005X6S1C105K050BC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer PN" "C1005X6S1C105K050EC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X6S" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.12 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0402" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -3088,7 +2653,7 @@
 		(property "Manufacturer PN" "C1005X5R1C155K050BC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.35 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0402" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -3378,12 +2943,12 @@
 		(property "Manufacturer PN" "C1005X5R1C225K050BC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.19 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "0402" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
 		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
-		(property "ki_keywords" "cap capacitor"
+		(property "ki_keywords" "cap capacitor replaces C_0402_2p2uF_10V_X5R C_0402_2p2uF_16V_X6S"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3432,151 +2997,6 @@
 			)
 		)
 		(symbol "C_0402_2p2uF_16V_X5R_1_1"
-			(text "0402 16V"
-				(at 0 0 0)
-				(effects
-					(font
-						(face "Arial Narrow")
-						(size 0.635 0.635)
-						(thickness 0.127)
-						(bold yes)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 3.81 270)
-				(length 2.794)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -3.81 90)
-				(length 2.794)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
-	(symbol "C_0402_2p2uF_16V_X6S"
-		(pin_numbers
-			(hide yes)
-		)
-		(pin_names
-			(offset 0.254)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "C"
-			(at 0.254 2.032 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2.2uF"
-			(at 0.254 -2.286 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "2.2uF, 16V, X6S, +/-10%, 0402 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1005X6S1C225K050BC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Manufacturer PN" "C1005X6S1C225K050BC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Dielectric" "X6S" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Package" "0402" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
-		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
-		(property "ki_keywords" "cap capacitor"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "C_0402_2p2uF_16V_X6S_0_1"
-			(polyline
-				(pts
-					(xy -2.032 0.762) (xy 2.032 0.762)
-				)
-				(stroke
-					(width 0.508)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.032 -0.762) (xy 2.032 -0.762)
-				)
-				(stroke
-					(width 0.508)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(symbol "C_0402_2p2uF_16V_X6S_1_1"
 			(text "0402 16V"
 				(at 0 0 0)
 				(effects

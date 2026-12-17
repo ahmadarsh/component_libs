@@ -48,7 +48,7 @@
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "1210" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
 		(property "Voltage" "100V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
-		(property "Sourcing Status" "DigiKey US indexed listing: 65,482 units; crawled 2 months ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US 2026-12-17, No exact record" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "ki_keywords" "cap capacitor"
 			(at 0 0 0)
 			(show_name no)

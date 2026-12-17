@@ -188,7 +188,7 @@
 		(property "Manufacturer PN" "C3225X5R1C106K200AA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.54 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "1210" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -333,7 +333,7 @@
 		(property "Manufacturer PN" "C3225X7R1C106K200AB" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X7R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.51 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "1210" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -478,7 +478,7 @@
 		(property "Manufacturer PN" "C3225X5R1C156M250AA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-20%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.68 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "1210" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -623,7 +623,7 @@
 		(property "Manufacturer PN" "C3225X7R1C156M250AB" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X7R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-20%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.79 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "1210" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -768,7 +768,7 @@
 		(property "Manufacturer PN" "C3225X5R1C226K250AA" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.73 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "1210" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -872,151 +872,6 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "C_1210_22uF_16V_X6S"
-		(pin_numbers
-			(hide yes)
-		)
-		(pin_names
-			(offset 0.254)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "C"
-			(at 0.254 2.032 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22uF"
-			(at 0.254 -2.286 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "22uF, 16 V, X6S, +/-20%, 1210 multilayer ceramic capacitor" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3225X6S1C226M250AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Manufacturer" "TDK" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Manufacturer PN" "C3225X6S1C226M250AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Dielectric" "X6S" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Tolerance" "+/-20%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Package" "1210" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
-		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
-		(property "ki_keywords" "cap capacitor"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "C_1210_22uF_16V_X6S_0_1"
-			(polyline
-				(pts
-					(xy -2.032 0.762) (xy 2.032 0.762)
-				)
-				(stroke
-					(width 0.508)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.032 -0.762) (xy 2.032 -0.762)
-				)
-				(stroke
-					(width 0.508)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(symbol "C_1210_22uF_16V_X6S_1_1"
-			(text "1210 16V"
-				(at 0 0 0)
-				(effects
-					(font
-						(face "Arial Narrow")
-						(size 0.635 0.635)
-						(thickness 0.127)
-						(bold yes)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 3.81 270)
-				(length 2.794)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -3.81 90)
-				(length 2.794)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
 	(symbol "C_1210_22uF_16V_X7R"
 		(pin_numbers
 			(hide yes)
@@ -1058,7 +913,7 @@
 		(property "Manufacturer PN" "C3225X7R1C226K250AC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X7R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-10%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 0.79 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "1210" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
@@ -1203,12 +1058,12 @@
 		(property "Manufacturer PN" "C1210C107M4PACTU" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Dielectric" "X5R" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Tolerance" "+/-20%" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Price" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Price" "USD 14.10 each at qty 1, DigiKey US cut tape, 2026-12-17" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 1 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Parametric Eq 2 PN" "" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "Package" "1210" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
 		(property "Voltage" "16V" (at 0 0 0) (effects (font (size 0.50 0.50)) (hide yes)))
-		(property "Sourcing Status" "DigiKey US indexed listing: 87,141 units; crawled 2 months ago; reviewed 2026-12-06" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Sourcing Status" "DigiKey US 2026-12-17, 61869 cut tape, Active" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 		(property "ki_keywords" "cap capacitor"
 			(at 0 0 0)
 			(show_name no)
